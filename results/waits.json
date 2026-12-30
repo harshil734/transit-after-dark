@@ -1,0 +1,1195 @@
+{
+ "settings": {
+  "pairs": 4000,
+  "seed": 2027,
+  "walk_m_per_s": 1.2,
+  "detour": 1.3,
+  "end_walk_m": 400,
+  "transfer_walk_m": 200,
+  "buffer_min": 2,
+  "leave_within_min": 30,
+  "feature_cap_min": 10,
+  "worth_it_min": 5,
+  "linked_trips": 1368
+ },
+ "after_dark": {
+  "trips": 4000,
+  "routed": {
+   "percent": 87.3,
+   "ci95": [
+    86.2,
+    88.3
+   ]
+  },
+  "base_has_transfer": {
+   "percent": 64.7,
+   "ci95": [
+    63.0,
+    66.2
+   ]
+  },
+  "base_transfer_wait": {
+   "trips": 2586,
+   "mean": 7.0,
+   "p10": 2.3,
+   "p25": 3.0,
+   "p50": 4.8,
+   "p75": 8.4,
+   "p90": 14.0
+  },
+  "base_wait_10_plus": {
+   "percent": 12.1,
+   "ci95": [
+    11.1,
+    13.2
+   ]
+  },
+  "base_wait_10_plus_and_helped_percent": 19.2,
+  "mean_wait_all_routed": {
+   "base": 5.2,
+   "least": 4.4
+  },
+  "by_cap": {
+   "0": {
+    "cut_5_min": {
+     "percent": 0.8,
+     "ci95": [
+      0.5,
+      1.1
+     ]
+    },
+    "minutes_saved": {
+     "median": 7.1,
+     "ci95": [
+      6.4,
+      8.6
+     ]
+    },
+    "minutes_later": {
+     "median": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "5": {
+    "cut_5_min": {
+     "percent": 3.0,
+     "ci95": [
+      2.5,
+      3.5
+     ]
+    },
+    "minutes_saved": {
+     "median": 7.3,
+     "ci95": [
+      6.8,
+      7.8
+     ]
+    },
+    "minutes_later": {
+     "median": 1.6,
+     "ci95": [
+      0.7,
+      2.1
+     ]
+    }
+   },
+   "10": {
+    "cut_5_min": {
+     "percent": 4.4,
+     "ci95": [
+      3.8,
+      5.0
+     ]
+    },
+    "minutes_saved": {
+     "median": 7.2,
+     "ci95": [
+      6.8,
+      7.8
+     ]
+    },
+    "minutes_later": {
+     "median": 3.0,
+     "ci95": [
+      2.2,
+      3.9
+     ]
+    }
+   },
+   "15": {
+    "cut_5_min": {
+     "percent": 6.1,
+     "ci95": [
+      5.4,
+      6.8
+     ]
+    },
+    "minutes_saved": {
+     "median": 6.9,
+     "ci95": [
+      6.5,
+      7.3
+     ]
+    },
+    "minutes_later": {
+     "median": 5.7,
+     "ci95": [
+      4.8,
+      6.8
+     ]
+    }
+   }
+  },
+  "free_tie_break": {
+   "any_cut": {
+    "percent": 5.2,
+    "ci95": [
+     4.6,
+     6.0
+    ]
+   },
+   "mean_minutes_over_all": 0.15
+  },
+  "helped_also_counting_transfer_walk": {
+   "percent": 4.0,
+   "ci95": [
+    3.4,
+    4.5
+   ]
+  },
+  "helped_without_connections_under_5_min": {
+   "percent": 2.5,
+   "ci95": [
+    2.1,
+    3.0
+   ]
+  },
+  "if_base_left_earliest": {
+   "helped": {
+    "percent": 13.8,
+    "ci95": [
+     12.8,
+     14.9
+    ]
+   },
+   "fixed_by_leaving_later": {
+    "percent": 10.1,
+    "ci95": [
+     9.2,
+     11.0
+    ]
+   }
+  },
+  "helped_by_direct_ride": {
+   "percent": 1.4,
+   "ci95": [
+    1.0,
+    1.7
+   ]
+  },
+  "leaves_later_by_median": 4.1,
+  "risk": {
+   "helped_trips": 177,
+   "helped_by_direct_ride": 54,
+   "helped_by_other_connection": 123,
+   "planned_wait_median": {
+    "base": 11.3,
+    "least": 3.5
+   },
+   "planned_wait_under_5_percent": {
+    "base": 0.0,
+    "least": 72.4
+   },
+   "wait_if_missed_median": {
+    "base": 20.0,
+    "least": 20.0
+   },
+   "no_later_direct_bus_percent": {
+    "base": 4.9,
+    "least": 4.9
+   },
+   "missed_wait_over_30_percent": {
+    "base": 11.4,
+    "least": 9.8
+   },
+   "missed_still_no_worse_than_base_plan_percent": 26.0,
+   "break_even_miss_percent": 49,
+   "first_bus_late_by_minutes": {
+    "0": {
+     "base_mean_wait": 11.4,
+     "least_mean_wait": 3.0,
+     "least_waits_longer_percent": 0.0
+    },
+    "3": {
+     "base_mean_wait": 8.4,
+     "least_mean_wait": 5.5,
+     "least_waits_longer_percent": 21.5
+    },
+    "5": {
+     "base_mean_wait": 6.4,
+     "least_mean_wait": 9.4,
+     "least_waits_longer_percent": 42.4
+    },
+    "10": {
+     "base_mean_wait": 8.0,
+     "least_mean_wait": 10.5,
+     "least_waits_longer_percent": 49.7
+    }
+   }
+  },
+  "by_origin_equity_quintile": {
+   "Highest Equity Priority": {
+    "trips": 1026,
+    "percent": 5.2,
+    "ci95": [
+     3.8,
+     6.5
+    ]
+   },
+   "Lowest": {
+    "trips": 606,
+    "percent": 3.3,
+    "ci95": [
+     2.0,
+     5.0
+    ]
+   },
+   "Middle": {
+    "trips": 746,
+    "percent": 4.3,
+    "ci95": [
+     2.9,
+     5.9
+    ]
+   },
+   "Second Highest": {
+    "trips": 1065,
+    "percent": 4.9,
+    "ci95": [
+     3.6,
+     6.3
+    ]
+   },
+   "Second Lowest": {
+    "trips": 557,
+    "percent": 3.6,
+    "ci95": [
+     2.2,
+     5.0
+    ]
+   }
+  },
+  "long_wait_stops": {
+   "trips": 484,
+   "stop_names": 176,
+   "way_around": {
+    "none": 350,
+    "tight_connection": 36,
+    "other_route": 46,
+    "leave_later": 44,
+    "direct": 8
+   },
+   "still_10_plus_after": 28,
+   "first_bus_late_by_minutes": {
+    "0": {
+     "base_mean_wait": 25.2,
+     "plan_mean_wait": 10.7
+    },
+    "3": {
+     "base_mean_wait": 22.3,
+     "plan_mean_wait": 8.0
+    },
+    "5": {
+     "base_mean_wait": 20.4,
+     "plan_mean_wait": 6.2
+    },
+    "10": {
+     "base_mean_wait": 15.7,
+     "plan_mean_wait": 24.4
+    }
+   },
+   "leave_later_minutes": 28.8,
+   "leave_later_saves": 28.0,
+   "top": [
+    {
+     "stop": "3rd Ave & Virginia St",
+     "trips": 37,
+     "percent_of_long_waits": 7.6,
+     "transfers": 104,
+     "percent_of_transfers_elsewhere": 18.0
+    },
+    {
+     "stop": "15th Ave NE & NE Campus Pkwy",
+     "trips": 19,
+     "percent_of_long_waits": 3.9,
+     "transfers": 54,
+     "percent_of_transfers_elsewhere": 18.4
+    },
+    {
+     "stop": "3rd Ave & Columbia St",
+     "trips": 16,
+     "percent_of_long_waits": 3.3,
+     "transfers": 63,
+     "percent_of_transfers_elsewhere": 18.5
+    },
+    {
+     "stop": "3rd Ave & Pike St",
+     "trips": 15,
+     "percent_of_long_waits": 3.1,
+     "transfers": 93,
+     "percent_of_transfers_elsewhere": 18.8
+    },
+    {
+     "stop": "3rd Ave & Pine St",
+     "trips": 10,
+     "percent_of_long_waits": 2.1,
+     "transfers": 58,
+     "percent_of_transfers_elsewhere": 18.8
+    },
+    {
+     "stop": "Northgate Station - Bay 1",
+     "trips": 10,
+     "percent_of_long_waits": 2.1,
+     "transfers": 40,
+     "percent_of_transfers_elsewhere": 18.6
+    },
+    {
+     "stop": "12th Ave S & S Jackson St",
+     "trips": 9,
+     "percent_of_long_waits": 1.9,
+     "transfers": 15,
+     "percent_of_transfers_elsewhere": 18.5
+    },
+    {
+     "stop": "Columbia City",
+     "trips": 8,
+     "percent_of_long_waits": 1.7,
+     "transfers": 13,
+     "percent_of_transfers_elsewhere": 18.5
+    },
+    {
+     "stop": "NE Pacific St & 15th Ave NE",
+     "trips": 8,
+     "percent_of_long_waits": 1.7,
+     "transfers": 10,
+     "percent_of_transfers_elsewhere": 18.5
+    },
+    {
+     "stop": "3rd Ave & Bell St",
+     "trips": 7,
+     "percent_of_long_waits": 1.4,
+     "transfers": 26,
+     "percent_of_transfers_elsewhere": 18.6
+    },
+    {
+     "stop": "3rd Ave & James St",
+     "trips": 7,
+     "percent_of_long_waits": 1.4,
+     "transfers": 31,
+     "percent_of_transfers_elsewhere": 18.7
+    },
+    {
+     "stop": "Aurora Ave N & N 85th St",
+     "trips": 7,
+     "percent_of_long_waits": 1.4,
+     "transfers": 13,
+     "percent_of_transfers_elsewhere": 18.5
+    }
+   ]
+  }
+ },
+ "daytime": {
+  "trips": 4000,
+  "routed": {
+   "percent": 92.0,
+   "ci95": [
+    91.1,
+    92.8
+   ]
+  },
+  "base_has_transfer": {
+   "percent": 69.7,
+   "ci95": [
+    68.2,
+    71.1
+   ]
+  },
+  "base_transfer_wait": {
+   "trips": 2787,
+   "mean": 5.3,
+   "p10": 2.2,
+   "p25": 2.9,
+   "p50": 4.0,
+   "p75": 6.3,
+   "p90": 9.2
+  },
+  "base_wait_10_plus": {
+   "percent": 5.7,
+   "ci95": [
+    5.0,
+    6.3
+   ]
+  },
+  "base_wait_10_plus_and_helped_percent": 32.7,
+  "mean_wait_all_routed": {
+   "base": 4.0,
+   "least": 3.1
+  },
+  "by_cap": {
+   "0": {
+    "cut_5_min": {
+     "percent": 0.8,
+     "ci95": [
+      0.6,
+      1.1
+     ]
+    },
+    "minutes_saved": {
+     "median": 6.3,
+     "ci95": [
+      5.7,
+      7.9
+     ]
+    },
+    "minutes_later": {
+     "median": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "5": {
+    "cut_5_min": {
+     "percent": 2.8,
+     "ci95": [
+      2.3,
+      3.3
+     ]
+    },
+    "minutes_saved": {
+     "median": 6.7,
+     "ci95": [
+      6.2,
+      7.1
+     ]
+    },
+    "minutes_later": {
+     "median": 1.4,
+     "ci95": [
+      0.9,
+      1.9
+     ]
+    }
+   },
+   "10": {
+    "cut_5_min": {
+     "percent": 4.7,
+     "ci95": [
+      4.0,
+      5.3
+     ]
+    },
+    "minutes_saved": {
+     "median": 6.3,
+     "ci95": [
+      6.0,
+      6.6
+     ]
+    },
+    "minutes_later": {
+     "median": 3.9,
+     "ci95": [
+      3.0,
+      4.8
+     ]
+    }
+   },
+   "15": {
+    "cut_5_min": {
+     "percent": 6.6,
+     "ci95": [
+      5.8,
+      7.4
+     ]
+    },
+    "minutes_saved": {
+     "median": 6.3,
+     "ci95": [
+      6.0,
+      6.5
+     ]
+    },
+    "minutes_later": {
+     "median": 8.1,
+     "ci95": [
+      7.0,
+      10.0
+     ]
+    }
+   }
+  },
+  "free_tie_break": {
+   "any_cut": {
+    "percent": 6.7,
+    "ci95": [
+     5.9,
+     7.4
+    ]
+   },
+   "mean_minutes_over_all": 0.17
+  },
+  "helped_also_counting_transfer_walk": {
+   "percent": 4.0,
+   "ci95": [
+    3.5,
+    4.7
+   ]
+  },
+  "helped_without_connections_under_5_min": {
+   "percent": 2.0,
+   "ci95": [
+    1.6,
+    2.5
+   ]
+  },
+  "if_base_left_earliest": {
+   "helped": {
+    "percent": 12.5,
+    "ci95": [
+     11.5,
+     13.4
+    ]
+   },
+   "fixed_by_leaving_later": {
+    "percent": 8.2,
+    "ci95": [
+     7.3,
+     9.1
+    ]
+   }
+  },
+  "helped_by_direct_ride": {
+   "percent": 1.1,
+   "ci95": [
+    0.8,
+    1.5
+   ]
+  },
+  "leaves_later_by_median": 0.0,
+  "risk": {
+   "helped_trips": 186,
+   "helped_by_direct_ride": 46,
+   "helped_by_other_connection": 140,
+   "planned_wait_median": {
+    "base": 10.1,
+    "least": 3.0
+   },
+   "planned_wait_under_5_percent": {
+    "base": 0.0,
+    "least": 85.7
+   },
+   "wait_if_missed_median": {
+    "base": 10.0,
+    "least": 10.2
+   },
+   "no_later_direct_bus_percent": {
+    "base": 0.0,
+    "least": 0.0
+   },
+   "missed_wait_over_30_percent": {
+    "base": 5.0,
+    "least": 5.0
+   },
+   "missed_still_no_worse_than_base_plan_percent": 45.7,
+   "break_even_miss_percent": 75,
+   "first_bus_late_by_minutes": {
+    "0": {
+     "base_mean_wait": 10.1,
+     "least_mean_wait": 3.1,
+     "least_waits_longer_percent": 0.0
+    },
+    "3": {
+     "base_mean_wait": 7.1,
+     "least_mean_wait": 6.0,
+     "least_waits_longer_percent": 30.1
+    },
+    "5": {
+     "base_mean_wait": 5.1,
+     "least_mean_wait": 7.9,
+     "least_waits_longer_percent": 50.0
+    },
+    "10": {
+     "base_mean_wait": 6.7,
+     "least_mean_wait": 6.5,
+     "least_waits_longer_percent": 38.7
+    }
+   }
+  },
+  "by_origin_equity_quintile": {
+   "Highest Equity Priority": {
+    "trips": 1026,
+    "percent": 5.2,
+    "ci95": [
+     3.9,
+     6.6
+    ]
+   },
+   "Lowest": {
+    "trips": 606,
+    "percent": 4.3,
+    "ci95": [
+     2.8,
+     6.1
+    ]
+   },
+   "Middle": {
+    "trips": 746,
+    "percent": 4.7,
+    "ci95": [
+     3.2,
+     6.3
+    ]
+   },
+   "Second Highest": {
+    "trips": 1065,
+    "percent": 4.5,
+    "ci95": [
+     3.3,
+     5.8
+    ]
+   },
+   "Second Lowest": {
+    "trips": 557,
+    "percent": 4.3,
+    "ci95": [
+     2.7,
+     6.1
+    ]
+   }
+  }
+ },
+ "after_dark_if": {
+  "route_changes_on_one_bus_ignored": {
+   "cut_5_min": {
+    "percent": 4.3,
+    "ci95": [
+     3.7,
+     4.9
+    ]
+   },
+   "base_wait_10_plus": {
+    "percent": 12.4,
+    "ci95": [
+     11.3,
+     13.3
+    ]
+   }
+  },
+  "doubling_back_allowed": {
+   "cut_5_min": {
+    "percent": 4.5,
+    "ci95": [
+     3.9,
+     5.1
+    ]
+   },
+   "base_wait_10_plus": {
+    "percent": 9.7,
+    "ci95": [
+     8.8,
+     10.6
+    ]
+   }
+  },
+  "doubling_back_within_200_m_barred": {
+   "cut_5_min": {
+    "percent": 4.6,
+    "ci95": [
+     4.0,
+     5.2
+    ]
+   },
+   "base_wait_10_plus": {
+    "percent": 13.3,
+    "ci95": [
+     12.3,
+     14.4
+    ]
+   }
+  }
+ },
+ "examples": [
+  {
+   "note": "Leave later",
+   "query": "22:34:00",
+   "origin": {
+    "stop": "43095",
+    "name": "N 135th St & Linden Ave N",
+    "lat": "47.726090",
+    "lon": "-122.348007"
+   },
+   "destination": {
+    "stop": "24330",
+    "name": "34th Ave W & W Emerson St",
+    "lat": "47.654255",
+    "lon": "-122.400810"
+   },
+   "fastest": {
+    "leave": "22:52:58",
+    "arrive": "00:25:55",
+    "transfer_wait_min": 35.2,
+    "transfer_walk_min": 1.4,
+    "legs": [
+     {
+      "route": "E Line",
+      "trip": "849271241",
+      "board": {
+       "stop": "6990",
+       "name": "Aurora Ave N & N 135th St",
+       "lat": 47.726429,
+       "lon": -122.3451,
+       "time": "22:56:58"
+      },
+      "alight": {
+       "stop": "420",
+       "name": "3rd Ave & Virginia St",
+       "lat": 47.612438,
+       "lon": -122.34111,
+       "time": "23:26:12"
+      }
+     },
+     {
+      "route": "24",
+      "trip": "690553611+800864461",
+      "board": {
+       "stop": "600",
+       "name": "3rd Ave & Virginia St",
+       "lat": 47.612995,
+       "lon": -122.341743,
+       "time": "00:02:49"
+      },
+      "alight": {
+       "stop": "24720",
+       "name": "34th Ave W & W Emerson St",
+       "lat": 47.653786,
+       "lon": -122.401001,
+       "time": "00:24:56"
+      }
+     }
+    ],
+    "if_missed": null
+   },
+   "leave_later": {
+    "leave": "23:22:48",
+    "arrive": "00:25:55",
+    "transfer_wait_min": 6.2,
+    "transfer_walk_min": 1.4,
+    "legs": [
+     {
+      "route": "E Line",
+      "trip": "849269861",
+      "board": {
+       "stop": "6990",
+       "name": "Aurora Ave N & N 135th St",
+       "lat": 47.726429,
+       "lon": -122.3451,
+       "time": "23:26:48"
+      },
+      "alight": {
+       "stop": "420",
+       "name": "3rd Ave & Virginia St",
+       "lat": 47.612438,
+       "lon": -122.34111,
+       "time": "23:55:12"
+      }
+     },
+     {
+      "route": "24",
+      "trip": "690553611+800864461",
+      "board": {
+       "stop": "600",
+       "name": "3rd Ave & Virginia St",
+       "lat": 47.612995,
+       "lon": -122.341743,
+       "time": "00:02:49"
+      },
+      "alight": {
+       "stop": "24720",
+       "name": "34th Ave W & W Emerson St",
+       "lat": 47.653786,
+       "lon": -122.401001,
+       "time": "00:24:56"
+      }
+     }
+    ],
+    "if_missed": null
+   },
+   "least_wait": {
+    "leave": "22:52:58",
+    "arrive": "00:25:55",
+    "transfer_wait_min": 35.2,
+    "transfer_walk_min": 1.4,
+    "legs": [
+     {
+      "route": "E Line",
+      "trip": "849271241",
+      "board": {
+       "stop": "6990",
+       "name": "Aurora Ave N & N 135th St",
+       "lat": 47.726429,
+       "lon": -122.3451,
+       "time": "22:56:58"
+      },
+      "alight": {
+       "stop": "420",
+       "name": "3rd Ave & Virginia St",
+       "lat": 47.612438,
+       "lon": -122.34111,
+       "time": "23:26:12"
+      }
+     },
+     {
+      "route": "24",
+      "trip": "690553611+800864461",
+      "board": {
+       "stop": "600",
+       "name": "3rd Ave & Virginia St",
+       "lat": 47.612995,
+       "lon": -122.341743,
+       "time": "00:02:49"
+      },
+      "alight": {
+       "stop": "24720",
+       "name": "34th Ave W & W Emerson St",
+       "lat": 47.653786,
+       "lon": -122.401001,
+       "time": "00:24:56"
+      }
+     }
+    ],
+    "if_missed": null
+   }
+  },
+  {
+   "note": "Direct bus",
+   "query": "22:50:00",
+   "origin": {
+    "stop": "1540",
+    "name": "James St & 5th Ave",
+    "lat": "47.603802",
+    "lon": "-122.329094"
+   },
+   "destination": {
+    "stop": "12140",
+    "name": "31st Ave S & S Walker St",
+    "lat": "47.583424",
+    "lon": "-122.293106"
+   },
+   "fastest": {
+    "leave": "22:51:46",
+    "arrive": "23:25:44",
+    "transfer_wait_min": 11.3,
+    "transfer_walk_min": 3.2,
+    "legs": [
+     {
+      "route": "1 Line",
+      "trip": "L-LLR_2026-10-19_20260903_Link_Fall26PHActive_Weekday_100479_2133",
+      "board": {
+       "stop": "L-501",
+       "name": "Pioneer Square",
+       "lat": 47.602073,
+       "lon": -122.330876,
+       "time": "22:56:00"
+      },
+      "alight": {
+       "stop": "L-55949",
+       "name": "Mount Baker",
+       "lat": 47.576121,
+       "lon": -122.297388,
+       "time": "23:07:30"
+      }
+     },
+     {
+      "route": "14",
+      "trip": "562520941+800581781",
+      "board": {
+       "stop": "8403",
+       "name": "Mount Baker Transit Center - Bay 3",
+       "lat": 47.577686,
+       "lon": -122.297073,
+       "time": "23:22:00"
+      },
+      "alight": {
+       "stop": "11750",
+       "name": "31st Ave S & S College St",
+       "lat": 47.582707,
+       "lon": -122.292892,
+       "time": "23:24:16"
+      }
+     }
+    ],
+    "if_missed": {
+     "wait_min": 6.3,
+     "arrive": "23:37:49"
+    }
+   },
+   "leave_later": null,
+   "least_wait": {
+    "leave": "23:04:26",
+    "arrive": "23:28:33",
+    "transfer_wait_min": 0.0,
+    "transfer_walk_min": 0.0,
+    "legs": [
+     {
+      "route": "4",
+      "trip": "788757971+788759141+854566021",
+      "board": {
+       "stop": "1570",
+       "name": "James St & 5th Ave",
+       "lat": 47.603771,
+       "lon": -122.328773,
+       "time": "23:04:52"
+      },
+      "alight": {
+       "stop": "12484",
+       "name": "Martin L King Jr Way S & S Hill St",
+       "lat": 47.584259,
+       "lon": -122.298248,
+       "time": "23:21:23"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "note": "Tight connection",
+   "query": "20:17:00",
+   "origin": {
+    "stop": "37353",
+    "name": "University Way NE & NE Ravenna Blvd",
+    "lat": "47.670776",
+    "lon": "-122.312927"
+   },
+   "destination": {
+    "stop": "28425",
+    "name": "8th Ave NW & NW 45th St",
+    "lat": "47.661701",
+    "lon": "-122.366081"
+   },
+   "fastest": {
+    "leave": "20:26:14",
+    "arrive": "21:11:22",
+    "transfer_wait_min": 12.9,
+    "transfer_walk_min": 1.1,
+    "legs": [
+     {
+      "route": "45",
+      "trip": "851916441",
+      "board": {
+       "stop": "37353",
+       "name": "University Way NE & NE Ravenna Blvd",
+       "lat": 47.670776,
+       "lon": -122.312927,
+       "time": "20:26:14"
+      },
+      "alight": {
+       "stop": "37060",
+       "name": "NW 85th St & 8th Ave NW",
+       "lat": 47.690723,
+       "lon": -122.366653,
+       "time": "20:50:00"
+      }
+     },
+     {
+      "route": "28",
+      "trip": "721369681+854719241",
+      "board": {
+       "stop": "28080",
+       "name": "8th Ave NW & NW 85th St",
+       "lat": 47.690311,
+       "lon": -122.366165,
+       "time": "21:04:00"
+      },
+      "alight": {
+       "stop": "28250",
+       "name": "8th Ave NW & NW 46th St",
+       "lat": 47.661934,
+       "lon": -122.366287,
+       "time": "21:10:49"
+      }
+     }
+    ],
+    "if_missed": {
+     "wait_min": 30.0,
+     "arrive": "21:41:22"
+    }
+   },
+   "leave_later": null,
+   "least_wait": {
+    "leave": "20:26:14",
+    "arrive": "21:13:30",
+    "transfer_wait_min": 2.0,
+    "transfer_walk_min": 0.0,
+    "legs": [
+     {
+      "route": "45",
+      "trip": "851916441",
+      "board": {
+       "stop": "37353",
+       "name": "University Way NE & NE Ravenna Blvd",
+       "lat": 47.670776,
+       "lon": -122.312927,
+       "time": "20:26:14"
+      },
+      "alight": {
+       "stop": "37081",
+       "name": "NW 85th St & 15th Ave NW",
+       "lat": 47.690678,
+       "lon": -122.377609,
+       "time": "20:54:00"
+      }
+     },
+     {
+      "route": "40",
+      "trip": "811901081",
+      "board": {
+       "stop": "37081",
+       "name": "NW 85th St & 15th Ave NW",
+       "lat": 47.690678,
+       "lon": -122.377609,
+       "time": "20:56:00"
+      },
+      "alight": {
+       "stop": "28265",
+       "name": "Leary Way NW & 8th Ave NW",
+       "lat": 47.660751,
+       "lon": -122.366592,
+       "time": "21:11:28"
+      }
+     }
+    ],
+    "if_missed": {
+     "wait_min": 15.0,
+     "arrive": "21:27:30"
+    }
+   }
+  },
+  {
+   "note": "No better route found",
+   "query": "22:17:00",
+   "origin": {
+    "stop": "41988",
+    "name": "Broadway & Terrace St",
+    "lat": "47.604641",
+    "lon": "-122.320854"
+   },
+   "destination": {
+    "stop": "14960",
+    "name": "Alki Ave SW & 61st Ave SW",
+    "lat": "47.578995",
+    "lon": "-122.410797"
+   },
+   "fastest": {
+    "leave": "22:22:07",
+    "arrive": "23:28:00",
+    "transfer_wait_min": 15.0,
+    "transfer_walk_min": 1.0,
+    "legs": [
+     {
+      "route": "60",
+      "trip": "881510461",
+      "board": {
+       "stop": "42010",
+       "name": "9th Ave & Alder St",
+       "lat": 47.603474,
+       "lon": -122.322968,
+       "time": "22:25:49"
+      },
+      "alight": {
+       "stop": "30790",
+       "name": "15th Ave S & S Dakota St",
+       "lat": 47.566994,
+       "lon": -122.313576,
+       "time": "22:40:51"
+      }
+     },
+     {
+      "route": "50",
+      "trip": "664485221",
+      "board": {
+       "stop": "30510",
+       "name": "15th Ave S & S Dakota St",
+       "lat": 47.567486,
+       "lon": -122.313354,
+       "time": "22:56:52"
+      },
+      "alight": {
+       "stop": "14960",
+       "name": "Alki Ave SW & 61st Ave SW",
+       "lat": 47.578995,
+       "lon": -122.410797,
+       "time": "23:28:00"
+      }
+     }
+    ],
+    "if_missed": {
+     "wait_min": 32.0,
+     "arrive": "00:00:00"
+    }
+   },
+   "leave_later": null,
+   "least_wait": {
+    "leave": "22:22:07",
+    "arrive": "23:28:00",
+    "transfer_wait_min": 15.0,
+    "transfer_walk_min": 1.0,
+    "legs": [
+     {
+      "route": "60",
+      "trip": "881510461",
+      "board": {
+       "stop": "42010",
+       "name": "9th Ave & Alder St",
+       "lat": 47.603474,
+       "lon": -122.322968,
+       "time": "22:25:49"
+      },
+      "alight": {
+       "stop": "30790",
+       "name": "15th Ave S & S Dakota St",
+       "lat": 47.566994,
+       "lon": -122.313576,
+       "time": "22:40:51"
+      }
+     },
+     {
+      "route": "50",
+      "trip": "664485221",
+      "board": {
+       "stop": "30510",
+       "name": "15th Ave S & S Dakota St",
+       "lat": 47.567486,
+       "lon": -122.313354,
+       "time": "22:56:52"
+      },
+      "alight": {
+       "stop": "14960",
+       "name": "Alki Ave SW & 61st Ave SW",
+       "lat": 47.578995,
+       "lon": -122.410797,
+       "time": "23:28:00"
+      }
+     }
+    ],
+    "if_missed": {
+     "wait_min": 32.0,
+     "arrive": "00:00:00"
+    }
+   }
+  }
+ ]
+}

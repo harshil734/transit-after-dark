@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transit After Dark · Harshil Shah</title>
+<meta name="description" content="Our class pitched a Safest button for a transit app. I tested it against Seattle's police data and bus schedules.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="name" href="#top">Transit After Dark</a>
+  <p>March 2026. Updated December 2026.</p>
+  <a href="https://github.com/harshil734/transit-after-dark">Code and data</a>
+</header>
+
+<main id="top">
+<section class="intro">
+  <h1>Should a transit app tell you which route is safest?</h1>
+  <div>
+    <p>In March 2026, my product management team at the University of Washington pitched a “Safest” button and live crime alerts for the Transit app. In December I went back and tested the pitch against Seattle’s own police data and bus schedules.</p>
+    <p>I’d drop the button. I’d test something smaller: tell riders before they leave when a night trip has a long wait at the transfer, and suggest a better plan when there is one.</p>
+  </div>
+</section>
+
+<section class="calls" aria-label="Decisions">
+  <table>
+    <thead><tr><th>Idea</th><th>What the data showed</th><th>My call</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#safest">“Safest” route</a><small>Team pitch, March</small></td><td>71% of the score is property crime. More than half of crimes against people have no published location.</td><td><b>Drop</b></td></tr>
+      <tr><td><a href="#alerts">Live crime alerts</a><small>Team pitch, March</small></td><td>The volume looks manageable, but the public police feeds update once a day.</td><td><b>Hold</b> until an agency can supply a live feed</td></tr>
+      <tr><td><a href="#waiting">Less-waiting route</a><small>My idea, December</small></td><td>Helps 4.4% of trips after dark. Most of those get a connection that’s easier to miss.</td><td><b>Drop</b></td></tr>
+      <tr><td><a href="#notice">Long-wait notice</a><small>My idea, December</small></td><td>12% of trips after dark include a transfer wait of 10 minutes or more. About 1 in 5 of those have a better plan that isn’t rushed.</td><td><b>Test</b> with riders next</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="safest">
+  <div class="text">
+    <h2>“Safest” would mostly count property crime</h2>
+    <p>Our wireframe tagged each route “Med Risk” or “Low Risk.” I took 199 pairs of places where riders can choose between direct routes and scored each route the way that tag implies, by counting crimes within 120 meters of each stop.</p>
+    <p>The ranking is stable: on alternate weeks, the same route wins 94% of the time. But property crime makes up 71% of the score, and 56% of crimes against people have no published location, so they can’t count at all.</p>
+    <p>The winner also depends on a choice riders would never see. Count only crimes against people and it changes about 1 time in 4. Divide by how many buses serve each stop and it changes about 1 time in 3.</p>
+    <p>The warnings would also fall unevenly. Seattle’s equity index ranks areas by race, income and health. If the fifth of stops with the most crime nearby were marked high risk, that would cover 29% of stops in the highest-priority areas and 7% in the lowest.</p>
+  </div>
+  <div class="figures">
+    <figure>
+      <figcaption>Offenses with no published location</figcaption>
+      <div id="hidden" class="bars"></div>
+    </figure>
+    <figure>
+      <figcaption>Stops that would be marked high risk, by the city’s equity index</figcaption>
+      <div id="flagged" class="bars"></div>
+      <p class="note">The middle group is marked as often as the highest, and part of the gap is where service runs. Adjusted for departures at each stop, it narrows from 21 points to 10. These are estimates; hover a bar for its 95% interval.</p>
+    </figure>
+  </div>
+</section>
+
+<section id="alerts">
+  <div class="text">
+    <h2>Alert volume is manageable, but there’s no live data</h2>
+    <p>Our mockup said “Reported 4 min ago. 120m from your next stop.” I replayed eight weeks of police calls against 3,000 scheduled rides after dark to see how often that would fire.</p>
+    <p>About 1 ride in 17 would get an alert. What they’d say is a bigger problem. Police closed only 14% of those calls as violence or a weapon. Limiting alerts to serious calls raises that to 47%.</p>
+    <p>Seattle’s public police data can’t support this, because both feeds refresh once a day. Even a live feed would have gaps: half of robbery calls and 80% of rape calls have no published location. I’d hold this until an agency can supply its own reports.</p>
+  </div>
+  <figure class="replay">
+    <figcaption>Out of 100 rides after dark, how many get an alert?</figcaption>
+    <form id="rule">
+      <fieldset><legend>Calls</legend>
+        <label><input type="radio" name="calls" value="broad" checked><span>Any safety call</span></label><label><input type="radio" name="calls" value="serious"><span>Serious only</span></label>
+      </fieldset>
+      <fieldset><legend>Distance from a stop</legend>
+        <label><input type="radio" name="radius" value="120" checked><span>120 m</span></label><label><input type="radio" name="radius" value="250"><span>250 m</span></label><label><input type="radio" name="radius" value="400"><span>400 m</span></label>
+      </fieldset>
+      <fieldset><legend>How far back before boarding</legend>
+        <label><input type="radio" name="window" value="10"><span>10 min</span></label><label><input type="radio" name="window" value="30" checked><span>30 min</span></label><label><input type="radio" name="window" value="60"><span>60 min</span></label>
+      </fieldset>
+    </form>
+    <div id="rides" role="img"></div>
+    <p id="rate" aria-live="polite"></p>
+    <p class="note">After dark here means boarding from 6 PM to midnight. Calls made during the ride count too.</p>
+  </figure>
+</section>
+
+<section id="waiting">
+  <div class="text">
+    <h2>My replacement breaks when buses run late</h2>
+    <p>Riders do have a problem here. In King County Metro’s 2025 survey, 57% were satisfied with their personal safety while waiting after dark. That’s up 21 points from 2024 and still the lowest of 15 items.</p>
+    <p>So I tried an option with no crime data: offer the route with the least waiting at the transfer, if it arrives no more than 10 minutes later. I planned 4,000 sample trips between 8 PM and midnight on the real timetable.</p>
+    <p>It cut the wait by at least 5 minutes on 4.4% of them, mostly by swapping in a tighter connection. It still comes out ahead if the first bus is 3 minutes late. At 5 minutes late, riders wait longer on average than if I’d left them alone.</p>
+  </div>
+  <figure>
+    <figcaption>Average transfer wait on the 177 trips it helps, in minutes</figcaption>
+    <div id="late" class="chart"></div>
+    <p class="note">A late first bus uses up the planned wait at first, until riders miss the connection. Assumes only the first bus is late. Waits over an hour count as an hour.</p>
+  </figure>
+</section>
+
+<section id="notice" class="night">
+  <div class="text">
+    <h2>Next: warn riders about the long wait</h2>
+    <p>After dark, 12% of the sample trips include a transfer wait of 10 minutes or more, about twice the midday share. That’s 484 trips, and I looked for a way around each one.</p>
+    <figure><figcaption>Ways around the 484 long waits</figcaption><div id="fixes" class="bars"></div></figure>
+    <p>So about 1 in 5 have a better plan with time to make the connection. Those still wait less on average when the first bus is 5 minutes late, but more when it’s 10 minutes late.</p>
+    <p>For the rest, the notice can only tell people what’s coming, so they can wait indoors, get a ride or go another time.</p>
+    <p>These four trips are from the January 2027 timetable.</p>
+    <p class="note">Each plan cuts the wait by 5 minutes or more, though 28 of the 98 better ones still leave a wait of 10 or more. Leaving later means by up to an hour, with no later arrival. Other plans can arrive up to 10 minutes later. A tight connection is under 5 minutes.</p>
+  </div>
+  <div class="phone">
+    <div id="pick" role="group" aria-label="Example trip"></div>
+    <div id="trip"></div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="text">
+    <h2>What I don’t know yet</h2>
+    <p><b>Whether riders want the notice.</b> I haven’t tested it with anyone. The <a href="https://github.com/harshil734/transit-after-dark/blob/main/next-test.md">next test</a> is eight riders who travel at night, with results set in advance that would make me drop this idea too.</p>
+    <p><b>Whether Metro could fix some of it.</b> Nearly a fifth of the long waits are at six places along 3rd Avenue. The busiest, 3rd and Virginia, stands out: 36% of sampled transfers there are long, against 18% everywhere else. I’d ask Metro’s schedulers about that stop first.</p>
+  </div>
+  <div class="text">
+    <p><b>Where people really ride.</b> I sampled by scheduled service, because stop-level ridership wasn’t in the data I had. Downtown riders would probably see more alerts than I estimate.</p>
+    <p><b>How late buses run.</b> Everything here uses the schedule for one Wednesday. Real arrival data would show how often tight connections fail.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>The March 2026 concept was a five-person class project at the UW Foster School of Business. The December 2026 analysis, prototype and conclusions are by <a href="https://github.com/harshil734">Harshil Shah</a>. Not affiliated with Transit, King County Metro or Sound Transit.</p>
+  <p>Transit scheduling, geographic, and real-time data provided by permission of King County. Link schedules from Sound Transit, as is. Police data and equity index from the City of Seattle. Survey: <a href="https://kingcounty.gov/-/media/king-county/depts/metro/documents/about/data-and-reports/2025/2025-rider-non-rider-survey.pdf">Metro Rider/Non-Rider Survey, 2025</a>.</p>
+</footer>
+</body>
+</html>

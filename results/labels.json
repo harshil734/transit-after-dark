@@ -1,0 +1,533 @@
+{
+ "visibility": {
+  "all": {
+   "offenses": 71645,
+   "redacted": 10866,
+   "missing": 1034,
+   "no_location_pct": 16.6
+  },
+  "rider_types": {
+   "offenses": 13049,
+   "redacted": 5784,
+   "missing": 91,
+   "no_location_pct": 45.0
+  },
+  "any": {
+   "offenses": 2821,
+   "redacted": 636,
+   "missing": 25,
+   "no_location_pct": 23.4
+  },
+  "person": {
+   "offenses": 13183,
+   "redacted": 7325,
+   "missing": 75,
+   "no_location_pct": 56.1
+  },
+  "property": {
+   "offenses": 49045,
+   "redacted": 1173,
+   "missing": 891,
+   "no_location_pct": 4.2
+  },
+  "society": {
+   "offenses": 6596,
+   "redacted": 1732,
+   "missing": 43,
+   "no_location_pct": 26.9
+  },
+  "Aggravated Assault": {
+   "offenses": 3433,
+   "redacted": 1197,
+   "missing": 36,
+   "no_location_pct": 35.9
+  },
+  "Fondling": {
+   "offenses": 227,
+   "redacted": 169,
+   "missing": 1,
+   "no_location_pct": 74.9
+  },
+  "Intimidation": {
+   "offenses": 2232,
+   "redacted": 1622,
+   "missing": 5,
+   "no_location_pct": 72.9
+  },
+  "Murder & Nonnegligent Manslaughter": {
+   "offenses": 24,
+   "redacted": 24,
+   "missing": 0,
+   "no_location_pct": 100.0
+  },
+  "Pocket-picking": {
+   "offenses": 199,
+   "redacted": 1,
+   "missing": 1,
+   "no_location_pct": 1.0
+  },
+  "Purse-snatching": {
+   "offenses": 27,
+   "redacted": 0,
+   "missing": 0,
+   "no_location_pct": 0.0
+  },
+  "Rape": {
+   "offenses": 529,
+   "redacted": 524,
+   "missing": 0,
+   "no_location_pct": 99.1
+  },
+  "Robbery": {
+   "offenses": 1435,
+   "redacted": 198,
+   "missing": 15,
+   "no_location_pct": 14.8
+  },
+  "Simple Assault": {
+   "offenses": 4943,
+   "redacted": 2049,
+   "missing": 33,
+   "no_location_pct": 42.1
+  }
+ },
+ "delay": {
+  "all": {
+   "offenses": 56181,
+   "negative_dropped": 114,
+   "median_hours": 17.4,
+   "p90_days": 15.8,
+   "within_30_min_pct": 1.9
+  },
+  "person": {
+   "offenses": 10309,
+   "negative_dropped": 28,
+   "median_hours": 3.0,
+   "p90_days": 2.7,
+   "within_30_min_pct": 1.6
+  },
+  "rider_types": {
+   "offenses": 10216,
+   "negative_dropped": 26,
+   "median_hours": 2.8,
+   "p90_days": 2.7,
+   "within_30_min_pct": 1.8
+  },
+  "all_without_midnight_times": {
+   "offenses": 51293,
+   "negative_dropped": 111,
+   "median_hours": 12.7,
+   "p90_days": 13.9,
+   "within_30_min_pct": 2.0
+  }
+ },
+ "safest": {
+  "choices": 275,
+  "route_sets": 93,
+  "places_used": 89,
+  "choices_with_different_stops": 199,
+  "route_sets_with_different_stops": 86,
+  "options_per_choice": {
+   "2": 150,
+   "3": 28,
+   "4": 11,
+   "5": 5,
+   "6": 4,
+   "11": 1
+  },
+  "median_crimes_per_option": 823.5,
+  "median_gap_pct": 19.2,
+  "similar": {
+   "identical_stops": {
+    "pct": 8.6,
+    "ci95": [
+     3.8,
+     16.7
+    ],
+    "every_pair_pct": 27.6,
+    "pairs": 275
+   },
+   "half_or_more_stops_shared": {
+    "pct": 25.8,
+    "ci95": [
+     13.7,
+     41.0
+    ],
+    "every_pair_pct": 38.5,
+    "pairs": 275
+   },
+   "score_gap_under_10pct": {
+    "pct": 33.9,
+    "ci95": [
+     19.4,
+     50.3
+    ],
+    "every_pair_pct": 48.7,
+    "pairs": 275
+   },
+   "both": {
+    "pct": 21.1,
+    "ci95": [
+     10.7,
+     34.3
+    ],
+    "every_pair_pct": 34.5,
+    "pairs": 275
+   }
+  },
+  "ranked": {
+   "same_winner_by_chance": {
+    "pct": 42.6,
+    "ci95": [
+     38.6,
+     47.4
+    ],
+    "every_pair_pct": 44.6,
+    "pairs": 199
+   },
+   "same_winner_alternate_weeks": {
+    "pct": 94.4,
+    "ci95": [
+     85.1,
+     99.1
+    ],
+    "every_pair_pct": 93.5,
+    "pairs": 199
+   },
+   "same_winner_gap_under_10pct": {
+    "pct": 80.1,
+    "ci95": [
+     54.0,
+     94.9
+    ],
+    "every_pair_pct": 77.6,
+    "pairs": 58
+   },
+   "same_winner_gap_10pct_or_more": {
+    "pct": 100.0,
+    "ci95": [
+     100.0,
+     100.0
+    ],
+    "every_pair_pct": 100.0,
+    "pairs": 141
+   },
+   "same_winner_earlier_vs_later_weeks": {
+    "pct": 92.2,
+    "ci95": [
+     81.8,
+     98.2
+    ],
+    "every_pair_pct": 92.5,
+    "pairs": 199
+   },
+   "winner_changes_person_only": {
+    "pct": 23.5,
+    "ci95": [
+     10.7,
+     36.1
+    ],
+    "every_pair_pct": 26.6,
+    "pairs": 199
+   },
+   "person_ranking_repeats": {
+    "pct": 80.1,
+    "ci95": [
+     69.7,
+     90.5
+    ],
+    "every_pair_pct": 78.6,
+    "pairs": 199
+   },
+   "all_crimes_predict_person_ranking": {
+    "pct": 77.2,
+    "ci95": [
+     67.5,
+     88.1
+    ],
+    "every_pair_pct": 71.7,
+    "pairs": 199
+   },
+   "winner_changes_per_departure": {
+    "pct": 31.7,
+    "ci95": [
+     15.6,
+     47.9
+    ],
+    "every_pair_pct": 29.6,
+    "pairs": 199
+   },
+   "winner_changes_person_or_departure": {
+    "pct": 47.8,
+    "ci95": [
+     28.0,
+     63.4
+    ],
+    "every_pair_pct": 49.5,
+    "pairs": 199
+   },
+   "winner_changes_per_stop": {
+    "pct": 38.0,
+    "ci95": [
+     18.7,
+     52.4
+    ],
+    "every_pair_pct": 32.2,
+    "pairs": 199
+   },
+   "boarding_scores_tied": {
+    "pct": 36.1,
+    "ci95": [
+     21.7,
+     58.3
+    ],
+    "every_pair_pct": 45.7,
+    "pairs": 199
+   },
+   "winner_changes_boarding_stop_only": {
+    "pct": 48.4,
+    "ci95": [
+     28.1,
+     65.4
+    ],
+    "every_pair_pct": 46.6,
+    "pairs": 108
+   },
+   "chance_of_change_boarding_stop_only": {
+    "pct": 59.4,
+    "ci95": [
+     53.7,
+     64.0
+    ],
+    "every_pair_pct": 58.2,
+    "pairs": 108
+   },
+   "winner_has_fewest_stops": {
+    "pct": 56.6,
+    "ci95": [
+     42.2,
+     69.1
+    ],
+    "every_pair_pct": 50.4,
+    "pairs": 199
+   },
+   "property_share_of_score": {
+    "pct": 71.1,
+    "ci95": [
+     66.6,
+     78.0
+    ],
+    "every_pair_pct": 71.8,
+    "pairs": 199
+   }
+  },
+  "same_winner_random_week_splits": {
+   "pct": 93.2,
+   "middle_95": [
+    89.2,
+    96.8
+   ]
+  },
+  "other_settings": {
+   "radius_60m": {
+    "choices": 275,
+    "both": 21.2,
+    "same_winner_alternate_weeks": 87.0,
+    "winner_changes_person_only": 22.8,
+    "winner_changes_per_departure": 31.4
+   },
+   "radius_250m": {
+    "choices": 275,
+    "both": 23.3,
+    "same_winner_alternate_weeks": 92.5,
+    "winner_changes_person_only": 16.3,
+    "winner_changes_per_departure": 26.1
+   },
+   "random_places_1": {
+    "choices": 162,
+    "both": 29.7,
+    "same_winner_alternate_weeks": 87.0,
+    "winner_changes_person_only": 27.4,
+    "winner_changes_per_departure": 25.4
+   },
+   "random_places_2": {
+    "choices": 192,
+    "both": 21.4,
+    "same_winner_alternate_weeks": 92.8,
+    "winner_changes_person_only": 25.9,
+    "winner_changes_per_departure": 26.5
+   },
+   "random_places_3": {
+    "choices": 191,
+    "both": 23.3,
+    "same_winner_alternate_weeks": 90.5,
+    "winner_changes_person_only": 22.9,
+    "winner_changes_per_departure": 25.0
+   }
+  }
+ },
+ "equity": {
+  "stops": 2629,
+  "tracts": 176,
+  "raw_count": {
+   "Highest Equity Priority": {
+    "stops": 611,
+    "flagged": 175,
+    "pct": 28.6,
+    "ci95": [
+     17.7,
+     41.1
+    ]
+   },
+   "Second Highest": {
+    "stops": 625,
+    "flagged": 132,
+    "pct": 21.1,
+    "ci95": [
+     14.1,
+     31.0
+    ]
+   },
+   "Middle": {
+    "stops": 419,
+    "flagged": 125,
+    "pct": 29.8,
+    "ci95": [
+     20.1,
+     42.2
+    ]
+   },
+   "Second Lowest": {
+    "stops": 497,
+    "flagged": 61,
+    "pct": 12.3,
+    "ci95": [
+     6.0,
+     21.6
+    ]
+   },
+   "Lowest": {
+    "stops": 477,
+    "flagged": 35,
+    "pct": 7.3,
+    "ci95": [
+     3.3,
+     12.7
+    ]
+   },
+   "highest_minus_lowest_points": 21.3,
+   "gap_ci95": [
+    7.8,
+    35.6
+   ]
+  },
+  "person_count": {
+   "Highest Equity Priority": {
+    "stops": 611,
+    "flagged": 206,
+    "pct": 33.7,
+    "ci95": [
+     24.3,
+     46.9
+    ]
+   },
+   "Second Highest": {
+    "stops": 625,
+    "flagged": 147,
+    "pct": 23.5,
+    "ci95": [
+     16.6,
+     33.8
+    ]
+   },
+   "Middle": {
+    "stops": 419,
+    "flagged": 123,
+    "pct": 29.4,
+    "ci95": [
+     20.6,
+     43.3
+    ]
+   },
+   "Second Lowest": {
+    "stops": 497,
+    "flagged": 54,
+    "pct": 10.9,
+    "ci95": [
+     5.5,
+     20.2
+    ]
+   },
+   "Lowest": {
+    "stops": 477,
+    "flagged": 19,
+    "pct": 4.0,
+    "ci95": [
+     1.9,
+     10.6
+    ]
+   },
+   "highest_minus_lowest_points": 29.7,
+   "gap_ci95": [
+    18.7,
+    42.8
+   ]
+  },
+  "per_departure": {
+   "Highest Equity Priority": {
+    "stops": 611,
+    "flagged": 126,
+    "pct": 20.6,
+    "ci95": [
+     14.9,
+     28.1
+    ]
+   },
+   "Second Highest": {
+    "stops": 625,
+    "flagged": 126,
+    "pct": 20.2,
+    "ci95": [
+     14.8,
+     27.7
+    ]
+   },
+   "Middle": {
+    "stops": 419,
+    "flagged": 122,
+    "pct": 29.1,
+    "ci95": [
+     21.6,
+     37.6
+    ]
+   },
+   "Second Lowest": {
+    "stops": 497,
+    "flagged": 100,
+    "pct": 20.1,
+    "ci95": [
+     13.9,
+     28.1
+    ]
+   },
+   "Lowest": {
+    "stops": 477,
+    "flagged": 52,
+    "pct": 10.9,
+    "ci95": [
+     6.3,
+     16.6
+    ]
+   },
+   "highest_minus_lowest_points": 9.7,
+   "gap_ci95": [
+    0.9,
+    18.9
+   ]
+  },
+  "gap_change_after_dividing_ci95": [
+   -24.8,
+   -0.6
+  ]
+ }
+}

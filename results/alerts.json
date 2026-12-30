@@ -1,0 +1,881 @@
+{
+ "weekdays": 37,
+ "rides_per_period": 3000,
+ "interval": "95%, clustered by ride and by day",
+ "sampling": "scheduled departures in Seattle, equally likely; not ridership",
+ "calls": {
+  "uncurated": {
+   "calls": 19954,
+   "mapped": 15718,
+   "redacted": 3900,
+   "missing": 336,
+   "by_priority": {
+    "1": 4954,
+    "2": 9819,
+    "3": 5180,
+    "5": 1
+   },
+   "closed_as_violence_or_weapon": 0.075,
+   "top_final_types": {
+    "DISTURBANCE - OTHER": 0.178,
+    "SUSPICIOUS CIRCUM. - SUSPICIOUS PERSON": 0.172,
+    "ASSIST PUBLIC - OTHER (NON-SPECIFIED)": 0.086,
+    "CRISIS COMPLAINT - GENERAL": 0.08,
+    "PROWLER - TRESPASS": 0.063,
+    "DV - ARGUMENTS, DISTURBANCE (NO ARREST)": 0.037
+   }
+  },
+  "broad": {
+   "calls": 8802,
+   "mapped": 7628,
+   "redacted": 1029,
+   "missing": 145,
+   "by_priority": {
+    "1": 1548,
+    "2": 5291,
+    "3": 1963
+   },
+   "closed_as_violence_or_weapon": 0.129,
+   "top_final_types": {
+    "DISTURBANCE - OTHER": 0.279,
+    "SUSPICIOUS CIRCUM. - SUSPICIOUS PERSON": 0.254,
+    "ASSAULTS, OTHER": 0.067,
+    "CRISIS COMPLAINT - GENERAL": 0.053,
+    "SUSPICIOUS CIRCUM. - SUSPICIOUS VEHICLE": 0.046,
+    "ASSAULTS - HARASSMENT, THREATS": 0.037
+   }
+  },
+  "broad_without_suspicious": {
+   "calls": 5893,
+   "mapped": 5073,
+   "redacted": 746,
+   "missing": 74,
+   "by_priority": {
+    "1": 1396,
+    "2": 3584,
+    "3": 913
+   },
+   "closed_as_violence_or_weapon": 0.189,
+   "top_final_types": {
+    "DISTURBANCE - OTHER": 0.378,
+    "SUSPICIOUS CIRCUM. - SUSPICIOUS PERSON": 0.125,
+    "ASSAULTS, OTHER": 0.099,
+    "ASSAULTS - HARASSMENT, THREATS": 0.054,
+    "CRISIS COMPLAINT - GENERAL": 0.042,
+    "DISTURBANCE - NOISE": 0.029
+   }
+  },
+  "priority_1": {
+   "calls": 1548,
+   "mapped": 1262,
+   "redacted": 263,
+   "missing": 23,
+   "by_priority": {
+    "1": 1548
+   },
+   "closed_as_violence_or_weapon": 0.25,
+   "top_final_types": {
+    "DISTURBANCE - OTHER": 0.27,
+    "SUSPICIOUS CIRCUM. - SUSPICIOUS PERSON": 0.132,
+    "ASSAULTS, OTHER": 0.093,
+    "ASSAULTS - HARASSMENT, THREATS": 0.057,
+    "DISTURBANCE - NOISE": 0.052,
+    "CRISIS COMPLAINT - GENERAL": 0.046
+   }
+  },
+  "serious": {
+   "calls": 1777,
+   "mapped": 1531,
+   "redacted": 222,
+   "missing": 24,
+   "by_priority": {
+    "1": 855,
+    "2": 922
+   },
+   "closed_as_violence_or_weapon": 0.442,
+   "top_final_types": {
+    "DISTURBANCE - OTHER": 0.239,
+    "ASSAULTS, OTHER": 0.239,
+    "SUSPICIOUS CIRCUM. - SUSPICIOUS PERSON": 0.102,
+    "DISTURBANCE - FIGHT": 0.056,
+    "DISTURBANCE - NOISE": 0.041,
+    "ROBBERY - STRONG ARM": 0.035
+   }
+  }
+ },
+ "initial_types": {
+  "ASLT - CRITICAL (NO SHOOTINGS)": {
+   "calls": 234,
+   "without_location": 0.175,
+   "closed_as_violence_or_weapon": 0.474
+  },
+  "ASLT - MOLESTED ADULT (GROPED, FONDLED, ETC.)": {
+   "calls": 45,
+   "without_location": 0.444,
+   "closed_as_violence_or_weapon": 0.644
+  },
+  "ASLT - PERSON SHOT OR SHOT AT": {
+   "calls": 90,
+   "without_location": 0.167,
+   "closed_as_violence_or_weapon": 0.722
+  },
+  "ASLT - WITH OR W/O WPNS (NO SHOOTINGS)": {
+   "calls": 730,
+   "without_location": 0.073,
+   "closed_as_violence_or_weapon": 0.56
+  },
+  "BIAS": {
+   "calls": 34,
+   "without_location": 0.0,
+   "closed_as_violence_or_weapon": 0.0
+  },
+  "CARJACKING - IP/JO - ROBBERY": {
+   "calls": 10,
+   "without_location": 0.8,
+   "closed_as_violence_or_weapon": 0.9
+  },
+  "CARJACKING - ROBBERY": {
+   "calls": 5,
+   "without_location": 0.4,
+   "closed_as_violence_or_weapon": 0.4
+  },
+  "DISTURBANCE": {
+   "calls": 2513,
+   "without_location": 0.1,
+   "closed_as_violence_or_weapon": 0.033
+  },
+  "FIGHT - CRITICAL WITH WEAPONS": {
+   "calls": 24,
+   "without_location": 0.042,
+   "closed_as_violence_or_weapon": 0.333
+  },
+  "FIGHT - PHYSICAL (NO WEAPONS)": {
+   "calls": 206,
+   "without_location": 0.078,
+   "closed_as_violence_or_weapon": 0.49
+  },
+  "FIGHT - WITH WEAPONS": {
+   "calls": 12,
+   "without_location": 0.167,
+   "closed_as_violence_or_weapon": 0.333
+  },
+  "HARAS - NO BIAS OR THREATS": {
+   "calls": 176,
+   "without_location": 0.222,
+   "closed_as_violence_or_weapon": 0.0
+  },
+  "LEWD -  (EXPOSING, FLASHING)": {
+   "calls": 91,
+   "without_location": 0.286,
+   "closed_as_violence_or_weapon": 0.0
+  },
+  "PANHANDLING, AGGRESSIVE": {
+   "calls": 12,
+   "without_location": 0.0,
+   "closed_as_violence_or_weapon": 0.0
+  },
+  "RAPE": {
+   "calls": 117,
+   "without_location": 0.803,
+   "closed_as_violence_or_weapon": 0.641
+  },
+  "ROBBERY (INCL STRONG ARM)": {
+   "calls": 120,
+   "without_location": 0.5,
+   "closed_as_violence_or_weapon": 0.533
+  },
+  "ROBBERY - CRITICAL (INCLUDES STRONG ARM)": {
+   "calls": 75,
+   "without_location": 0.613,
+   "closed_as_violence_or_weapon": 0.68
+  },
+  "SEX IN PUBLIC PLACE (INCL MASTURBATION)": {
+   "calls": 59,
+   "without_location": 0.559,
+   "closed_as_violence_or_weapon": 0.0
+  },
+  "SHOTS HEARD - DELAY": {
+   "calls": 8,
+   "without_location": 0.0,
+   "closed_as_violence_or_weapon": 0.0
+  },
+  "SHOTS HEARD - IN PROGRESS": {
+   "calls": 283,
+   "without_location": 0.046,
+   "closed_as_violence_or_weapon": 0.046
+  },
+  "SUSPICIOUS PERSON, VEHICLE, OR INCIDENT": {
+   "calls": 2909,
+   "without_location": 0.122,
+   "closed_as_violence_or_weapon": 0.008
+  },
+  "THREATS (INCLS IN-PERSON/BY PHONE/IN WRITING)": {
+   "calls": 885,
+   "without_location": 0.102,
+   "closed_as_violence_or_weapon": 0.045
+  },
+  "WEAPN - GUN,DEADLY WPN (NO THRTS/ASLT/DIST)": {
+   "calls": 164,
+   "without_location": 0.061,
+   "closed_as_violence_or_weapon": 0.299
+  }
+ },
+ "daytime": {
+  "median_minutes": 16.2,
+  "median_stops": 14,
+  "policies": {
+   "uncurated, any remaining stop": {
+    "share_of_rides": [
+     0.109,
+     0.1034,
+     0.1145
+    ],
+    "alerts_per_ride": [
+     0.122,
+     0.1151,
+     0.1288
+    ],
+    "rides_with_alert_per_10": 1.09,
+    "alerts_closed_as_violence_or_weapon": 0.072
+   },
+   "broad, any remaining stop": {
+    "share_of_rides": [
+     0.0521,
+     0.0483,
+     0.0558
+    ],
+    "alerts_per_ride": [
+     0.0552,
+     0.0508,
+     0.0595
+    ],
+    "rides_with_alert_per_10": 0.52,
+    "alerts_closed_as_violence_or_weapon": 0.144
+   },
+   "broad_without_suspicious, any remaining stop": {
+    "share_of_rides": [
+     0.0405,
+     0.0372,
+     0.0438
+    ],
+    "alerts_per_ride": [
+     0.0425,
+     0.0388,
+     0.0462
+    ],
+    "rides_with_alert_per_10": 0.4,
+    "alerts_closed_as_violence_or_weapon": 0.183
+   },
+   "priority_1, any remaining stop": {
+    "share_of_rides": [
+     0.0078,
+     0.0066,
+     0.0091
+    ],
+    "alerts_per_ride": [
+     0.008,
+     0.0067,
+     0.0093
+    ],
+    "rides_with_alert_per_10": 0.08,
+    "alerts_closed_as_violence_or_weapon": 0.252
+   },
+   "serious, any remaining stop": {
+    "share_of_rides": [
+     0.0114,
+     0.0097,
+     0.013
+    ],
+    "alerts_per_ride": [
+     0.0116,
+     0.0099,
+     0.0133
+    ],
+    "rides_with_alert_per_10": 0.11,
+    "alerts_closed_as_violence_or_weapon": 0.428
+   },
+   "uncurated, boarding and alighting": {
+    "share_of_rides": [
+     0.0201,
+     0.0188,
+     0.0214
+    ],
+    "alerts_per_ride": [
+     0.0206,
+     0.0192,
+     0.022
+    ],
+    "rides_with_alert_per_10": 0.2,
+    "alerts_closed_as_violence_or_weapon": 0.072
+   },
+   "broad, boarding and alighting": {
+    "share_of_rides": [
+     0.0092,
+     0.0083,
+     0.0102
+    ],
+    "alerts_per_ride": [
+     0.0094,
+     0.0084,
+     0.0103
+    ],
+    "rides_with_alert_per_10": 0.09,
+    "alerts_closed_as_violence_or_weapon": 0.142
+   },
+   "broad_without_suspicious, boarding and alighting": {
+    "share_of_rides": [
+     0.0072,
+     0.0063,
+     0.008
+    ],
+    "alerts_per_ride": [
+     0.0072,
+     0.0064,
+     0.0081
+    ],
+    "rides_with_alert_per_10": 0.07,
+    "alerts_closed_as_violence_or_weapon": 0.178
+   },
+   "priority_1, boarding and alighting": {
+    "share_of_rides": [
+     0.0014,
+     0.0011,
+     0.0017
+    ],
+    "alerts_per_ride": [
+     0.0014,
+     0.0011,
+     0.0017
+    ],
+    "rides_with_alert_per_10": 0.01,
+    "alerts_closed_as_violence_or_weapon": 0.263
+   },
+   "serious, boarding and alighting": {
+    "share_of_rides": [
+     0.0019,
+     0.0016,
+     0.0023
+    ],
+    "alerts_per_ride": [
+     0.0019,
+     0.0016,
+     0.0023
+    ],
+    "rides_with_alert_per_10": 0.02,
+    "alerts_closed_as_violence_or_weapon": 0.412
+   }
+  },
+  "sensitivity": {
+   "wireframe": {
+    "120 m, 10 min": [
+     0.028,
+     0.0258,
+     0.0301
+    ],
+    "120 m, 30 min": [
+     0.0521,
+     0.0483,
+     0.0558
+    ],
+    "120 m, 60 min": [
+     0.085,
+     0.0795,
+     0.0905
+    ],
+    "250 m, 10 min": [
+     0.0618,
+     0.0577,
+     0.0659
+    ],
+    "250 m, 30 min": [
+     0.1123,
+     0.1054,
+     0.1193
+    ],
+    "250 m, 60 min": [
+     0.1768,
+     0.1669,
+     0.1867
+    ],
+    "400 m, 10 min": [
+     0.0925,
+     0.0867,
+     0.0983
+    ],
+    "400 m, 30 min": [
+     0.163,
+     0.1538,
+     0.1722
+    ],
+    "400 m, 60 min": [
+     0.2484,
+     0.2361,
+     0.2606
+    ]
+   },
+   "serious": {
+    "120 m, 10 min": [
+     0.0061,
+     0.0053,
+     0.007
+    ],
+    "120 m, 30 min": [
+     0.0114,
+     0.0097,
+     0.013
+    ],
+    "120 m, 60 min": [
+     0.0188,
+     0.0161,
+     0.0214
+    ],
+    "250 m, 10 min": [
+     0.0144,
+     0.0126,
+     0.0162
+    ],
+    "250 m, 30 min": [
+     0.0265,
+     0.0233,
+     0.0298
+    ],
+    "250 m, 60 min": [
+     0.0433,
+     0.0381,
+     0.0485
+    ],
+    "400 m, 10 min": [
+     0.0207,
+     0.018,
+     0.0234
+    ],
+    "400 m, 30 min": [
+     0.0376,
+     0.033,
+     0.0423
+    ],
+    "400 m, 60 min": [
+     0.0608,
+     0.0533,
+     0.0684
+    ]
+   }
+  },
+  "wireframe_by_ride": {
+   "never_in_8_weeks": 0.317,
+   "median_ride": 0.027,
+   "90th_percentile_ride": 0.135
+  },
+  "wireframe_boarding_areas": [
+   {
+    "area_around": "3rd Ave & Pike St",
+    "sampled_rides": 113,
+    "share_of_sampled_rides": 0.038,
+    "share_of_alerted_rides": 0.059,
+    "alert_rate": 0.081
+   },
+   {
+    "area_around": "3rd Ave & Columbia St",
+    "sampled_rides": 113,
+    "share_of_sampled_rides": 0.038,
+    "share_of_alerted_rides": 0.058,
+    "alert_rate": 0.081
+   },
+   {
+    "area_around": "4th Ave S & S Royal Brougham Way",
+    "sampled_rides": 48,
+    "share_of_sampled_rides": 0.016,
+    "share_of_alerted_rides": 0.031,
+    "alert_rate": 0.102
+   },
+   {
+    "area_around": "S Jackson St & 5th Ave S",
+    "sampled_rides": 45,
+    "share_of_sampled_rides": 0.015,
+    "share_of_alerted_rides": 0.026,
+    "alert_rate": 0.091
+   },
+   {
+    "area_around": "3rd Ave & Bell St",
+    "sampled_rides": 50,
+    "share_of_sampled_rides": 0.017,
+    "share_of_alerted_rides": 0.024,
+    "alert_rate": 0.075
+   },
+   {
+    "area_around": "S Jackson St & 12th Ave S",
+    "sampled_rides": 41,
+    "share_of_sampled_rides": 0.014,
+    "share_of_alerted_rides": 0.022,
+    "alert_rate": 0.086
+   },
+   {
+    "area_around": "Judkins Park Station - Bay 1",
+    "sampled_rides": 31,
+    "share_of_sampled_rides": 0.01,
+    "share_of_alerted_rides": 0.022,
+    "alert_rate": 0.109
+   },
+   {
+    "area_around": "E Pine St & Bellevue Ave",
+    "sampled_rides": 47,
+    "share_of_sampled_rides": 0.016,
+    "share_of_alerted_rides": 0.02,
+    "alert_rate": 0.067
+   }
+  ],
+  "wireframe_alert_sources": {
+   "stops": {
+    "3rd Ave & Virginia St": 0.04,
+    "3rd Ave & Pike St": 0.03,
+    "S Jackson St & 12th Ave S": 0.021,
+    "S Jackson St & Maynard Ave S": 0.02,
+    "S Jackson St & 5th Ave S": 0.019,
+    "3rd Ave & James St": 0.018,
+    "Prefontaine Pl S & Yesler Way": 0.017,
+    "3rd Ave & Bell St": 0.016,
+    "3rd Ave & Pine St": 0.015,
+    "Pioneer Square": 0.014
+   },
+   "initial_types": {
+    "DISTURBANCE": 0.334,
+    "SUSPICIOUS PERSON, VEHICLE, OR INCIDENT": 0.229,
+    "THREATS (INCLS IN-PERSON/BY PHONE/IN WRITING)": 0.14,
+    "ASLT - WITH OR W/O WPNS (NO SHOOTINGS)": 0.122,
+    "WEAPN - GUN,DEADLY WPN (NO THRTS/ASLT/DIST)": 0.032,
+    "ASLT - CRITICAL (NO SHOOTINGS)": 0.031,
+    "FIGHT - PHYSICAL (NO WEAPONS)": 0.021,
+    "HARAS - NO BIAS OR THREATS": 0.021
+   }
+  }
+ },
+ "after_dark": {
+  "median_minutes": 15.5,
+  "median_stops": 15,
+  "policies": {
+   "uncurated, any remaining stop": {
+    "share_of_rides": [
+     0.1143,
+     0.107,
+     0.1217
+    ],
+    "alerts_per_ride": [
+     0.1291,
+     0.1194,
+     0.1387
+    ],
+    "rides_with_alert_per_10": 1.14,
+    "alerts_closed_as_violence_or_weapon": 0.077
+   },
+   "broad, any remaining stop": {
+    "share_of_rides": [
+     0.0606,
+     0.0541,
+     0.0671
+    ],
+    "alerts_per_ride": [
+     0.0643,
+     0.0568,
+     0.0717
+    ],
+    "rides_with_alert_per_10": 0.61,
+    "alerts_closed_as_violence_or_weapon": 0.143
+   },
+   "broad_without_suspicious, any remaining stop": {
+    "share_of_rides": [
+     0.0441,
+     0.0382,
+     0.0499
+    ],
+    "alerts_per_ride": [
+     0.0464,
+     0.0398,
+     0.053
+    ],
+    "rides_with_alert_per_10": 0.44,
+    "alerts_closed_as_violence_or_weapon": 0.198
+   },
+   "priority_1, any remaining stop": {
+    "share_of_rides": [
+     0.0103,
+     0.0074,
+     0.0132
+    ],
+    "alerts_per_ride": [
+     0.0108,
+     0.0074,
+     0.0141
+    ],
+    "rides_with_alert_per_10": 0.1,
+    "alerts_closed_as_violence_or_weapon": 0.274
+   },
+   "serious, any remaining stop": {
+    "share_of_rides": [
+     0.0155,
+     0.0116,
+     0.0194
+    ],
+    "alerts_per_ride": [
+     0.0159,
+     0.0117,
+     0.02
+    ],
+    "rides_with_alert_per_10": 0.16,
+    "alerts_closed_as_violence_or_weapon": 0.466
+   },
+   "uncurated, boarding and alighting": {
+    "share_of_rides": [
+     0.0213,
+     0.0195,
+     0.0231
+    ],
+    "alerts_per_ride": [
+     0.022,
+     0.02,
+     0.0239
+    ],
+    "rides_with_alert_per_10": 0.21,
+    "alerts_closed_as_violence_or_weapon": 0.071
+   },
+   "broad, boarding and alighting": {
+    "share_of_rides": [
+     0.0106,
+     0.0092,
+     0.0121
+    ],
+    "alerts_per_ride": [
+     0.0108,
+     0.0093,
+     0.0123
+    ],
+    "rides_with_alert_per_10": 0.11,
+    "alerts_closed_as_violence_or_weapon": 0.138
+   },
+   "broad_without_suspicious, boarding and alighting": {
+    "share_of_rides": [
+     0.0079,
+     0.0067,
+     0.0091
+    ],
+    "alerts_per_ride": [
+     0.008,
+     0.0067,
+     0.0094
+    ],
+    "rides_with_alert_per_10": 0.08,
+    "alerts_closed_as_violence_or_weapon": 0.185
+   },
+   "priority_1, boarding and alighting": {
+    "share_of_rides": [
+     0.0018,
+     0.0012,
+     0.0024
+    ],
+    "alerts_per_ride": [
+     0.0019,
+     0.0012,
+     0.0025
+    ],
+    "rides_with_alert_per_10": 0.02,
+    "alerts_closed_as_violence_or_weapon": 0.226
+   },
+   "serious, boarding and alighting": {
+    "share_of_rides": [
+     0.0028,
+     0.002,
+     0.0037
+    ],
+    "alerts_per_ride": [
+     0.0028,
+     0.002,
+     0.0037
+    ],
+    "rides_with_alert_per_10": 0.03,
+    "alerts_closed_as_violence_or_weapon": 0.438
+   }
+  },
+  "sensitivity": {
+   "wireframe": {
+    "120 m, 10 min": [
+     0.0302,
+     0.0268,
+     0.0337
+    ],
+    "120 m, 30 min": [
+     0.0606,
+     0.0541,
+     0.0671
+    ],
+    "120 m, 60 min": [
+     0.1034,
+     0.0931,
+     0.1136
+    ],
+    "250 m, 10 min": [
+     0.0724,
+     0.0663,
+     0.0785
+    ],
+    "250 m, 30 min": [
+     0.1359,
+     0.1256,
+     0.1463
+    ],
+    "250 m, 60 min": [
+     0.2201,
+     0.2045,
+     0.2358
+    ],
+    "400 m, 10 min": [
+     0.1067,
+     0.0987,
+     0.1147
+    ],
+    "400 m, 30 min": [
+     0.1948,
+     0.1814,
+     0.2081
+    ],
+    "400 m, 60 min": [
+     0.3034,
+     0.2853,
+     0.3216
+    ]
+   },
+   "serious": {
+    "120 m, 10 min": [
+     0.0074,
+     0.0054,
+     0.0095
+    ],
+    "120 m, 30 min": [
+     0.0155,
+     0.0116,
+     0.0194
+    ],
+    "120 m, 60 min": [
+     0.0281,
+     0.0213,
+     0.0348
+    ],
+    "250 m, 10 min": [
+     0.0179,
+     0.0137,
+     0.0221
+    ],
+    "250 m, 30 min": [
+     0.0357,
+     0.0284,
+     0.0431
+    ],
+    "250 m, 60 min": [
+     0.0622,
+     0.0509,
+     0.0736
+    ],
+    "400 m, 10 min": [
+     0.0254,
+     0.02,
+     0.0307
+    ],
+    "400 m, 30 min": [
+     0.0506,
+     0.0413,
+     0.06
+    ],
+    "400 m, 60 min": [
+     0.088,
+     0.0735,
+     0.1026
+    ]
+   }
+  },
+  "wireframe_by_ride": {
+   "never_in_8_weeks": 0.258,
+   "median_ride": 0.054,
+   "90th_percentile_ride": 0.135
+  },
+  "wireframe_boarding_areas": [
+   {
+    "area_around": "3rd Ave & Pike St",
+    "sampled_rides": 129,
+    "share_of_sampled_rides": 0.043,
+    "share_of_alerted_rides": 0.073,
+    "alert_rate": 0.103
+   },
+   {
+    "area_around": "3rd Ave & Columbia St",
+    "sampled_rides": 91,
+    "share_of_sampled_rides": 0.03,
+    "share_of_alerted_rides": 0.047,
+    "alert_rate": 0.094
+   },
+   {
+    "area_around": "E Pine St & Bellevue Ave",
+    "sampled_rides": 60,
+    "share_of_sampled_rides": 0.02,
+    "share_of_alerted_rides": 0.03,
+    "alert_rate": 0.092
+   },
+   {
+    "area_around": "3rd Ave & Bell St",
+    "sampled_rides": 53,
+    "share_of_sampled_rides": 0.018,
+    "share_of_alerted_rides": 0.024,
+    "alert_rate": 0.082
+   },
+   {
+    "area_around": "S Jackson St & 5th Ave S",
+    "sampled_rides": 43,
+    "share_of_sampled_rides": 0.014,
+    "share_of_alerted_rides": 0.024,
+    "alert_rate": 0.101
+   },
+   {
+    "area_around": "S Jackson St & 12th Ave S",
+    "sampled_rides": 48,
+    "share_of_sampled_rides": 0.016,
+    "share_of_alerted_rides": 0.023,
+    "alert_rate": 0.089
+   },
+   {
+    "area_around": "Judkins Park Station - Bay 1",
+    "sampled_rides": 32,
+    "share_of_sampled_rides": 0.011,
+    "share_of_alerted_rides": 0.022,
+    "alert_rate": 0.124
+   },
+   {
+    "area_around": "4th Ave S & S Royal Brougham Way",
+    "sampled_rides": 37,
+    "share_of_sampled_rides": 0.012,
+    "share_of_alerted_rides": 0.018,
+    "alert_rate": 0.09
+   }
+  ],
+  "wireframe_alert_sources": {
+   "stops": {
+    "3rd Ave & Virginia St": 0.051,
+    "3rd Ave & Marion St": 0.022,
+    "3rd Ave & Bell St": 0.022,
+    "3rd Ave & Pine St": 0.021,
+    "3rd Ave & Pike St": 0.019,
+    "3rd Ave & Columbia St": 0.017,
+    "S Jackson St & Maynard Ave S": 0.016,
+    "S Jackson St & 12th Ave S": 0.016,
+    "NW Market St & Ballard Ave NW": 0.014,
+    "3rd Ave & James St": 0.012
+   },
+   "initial_types": {
+    "DISTURBANCE": 0.285,
+    "SUSPICIOUS PERSON, VEHICLE, OR INCIDENT": 0.278,
+    "THREATS (INCLS IN-PERSON/BY PHONE/IN WRITING)": 0.143,
+    "ASLT - WITH OR W/O WPNS (NO SHOOTINGS)": 0.106,
+    "FIGHT - PHYSICAL (NO WEAPONS)": 0.044,
+    "WEAPN - GUN,DEADLY WPN (NO THRTS/ASLT/DIST)": 0.031,
+    "ASLT - CRITICAL (NO SHOOTINGS)": 0.029,
+    "SHOTS HEARD - IN PROGRESS": 0.022
+   }
+  }
+ }
+}
