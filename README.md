@@ -6,7 +6,7 @@ March 2026. Updated December 2026.
 
 [![The case study page, with four ideas and the decision on each](overview.png)](https://harshil734.github.io/transit-after-dark/)
 
-For a product management class at the University of Washington, my team pitched a feature for the Transit app: live crime alerts and a "Fastest, Balanced, Safest" switch for routes. The pitch had personas, wireframes, a roadmap and a $6.9M NPV. It didn't have a test of whether the feature could work.
+For a product management class at the University of Washington, my team pitched a feature for the Transit app: live crime alerts and a "Fastest, Balanced, Safest" switch for routes. I rode buses and surveyed riders for it, and as a team we put together personas, wireframes, a roadmap and a $6.9M NPV. We didn't test whether the feature could work.
 
 In December I ran that test with Seattle's police data and bus schedules. I'd drop the "Safest" button. I'd test a notice that tells riders before they leave when a night trip has a long wait at the transfer, and suggests a better plan when there is one.
 
@@ -67,6 +67,6 @@ The repo includes the police and King County Metro data I used. Sound Transit's 
 
 ## Credits
 
-The March concept was a five-person class project at the Foster School of Business. The December analysis, prototype and conclusions are mine. This isn't affiliated with Transit, King County Metro or Sound Transit.
+The March concept was a class project at the Foster School of Business by Courtney Klein, Elijah LaRue, Harshil Shah, Hannah Trinh and Crystal Vo. The [wireframe](docs/assets/march-wireframe.jpg) is from our deck. The December analysis, prototype and conclusions are mine. This isn't affiliated with Transit, King County Metro or Sound Transit.
 
 Transit scheduling, geographic, and real-time data provided by permission of King County. Link schedules come from [Sound Transit](https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd), as is. The City of Seattle publishes the [crime](https://data.seattle.gov/d/tazs-3rd5), [police call](https://data.seattle.gov/d/33kz-ixgy) and [equity index](https://www.arcgis.com/home/item.html?id=3a6bcc7fa4c14c4daabdb1cd8f329758) data. Type is [Overpass](docs/assets/OFL.txt).

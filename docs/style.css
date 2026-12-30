@@ -33,6 +33,7 @@ main > section:not(.intro, .calls) { display: grid; grid-template-columns: minma
 #waiting { border-top: 1px solid var(--line); }
 #limits { border: 0; }
 figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .figures { display: grid; gap: 44px; }
 figcaption { font-weight: 700; margin-bottom: 14px; }
 .note { color: var(--soft); font-size: 15px; margin: 12px 0 0; }
